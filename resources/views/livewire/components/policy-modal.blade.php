@@ -7,8 +7,7 @@
         <span class="absolute right-5 bottom-4 text-zinc-300 text-xl md:text-2xl">//</span>
 
         <div class="absolute right-8 top-3">
-            <img src="{{ asset('images/pixel.gif') }}" alt="LOGO" draggable="false"
-                class="max-h-7 md:max-h-10">
+            <img src="{{ asset('images/pixel.gif') }}" alt="LOGO" draggable="false" class="max-h-7 md:max-h-10">
         </div>
 
         <div class="flex flex-col gap-2 justify-center items-start border-b border-b-zinc-300 w-full pb-2">
@@ -19,7 +18,8 @@
 
         <div class="flex flex-col text-sm">
             <p class="text-zinc-300">
-                USAMOS COOKIES PARA APRIMORAR SUA NAVEGAÇÃO. <br class="hidden md:block"> AO PERMANECER NO SITE,  VOCÊ ACEITA NOSSA POLÍTICA DE PRIVACIDADE. </p>
+                USAMOS COOKIES PARA APRIMORAR SUA NAVEGAÇÃO. <br class="hidden md:block"> AO PERMANECER NO SITE, VOCÊ
+                ACEITA NOSSA <a href="{{ route('policy') }}" class="underline">POLÍTICA DE PRIVACIDADE. </a></p>
         </div>
 
         <button id="privacyButton"
