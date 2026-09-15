@@ -9,6 +9,8 @@ Ele já vem configurado com:
 - Filament
 - TailwindCSS
 - Layout global (Navbar + Footer)
+- Página de erro 404 personalizada
+- Página de Política de Privacidade
 - Estrutura inicial pronta para desenvolvimento
 
 A ideia é: sempre que precisar iniciar um novo projeto, basta **clonar este repositório** e começar a desenvolver.
@@ -108,7 +110,7 @@ DB_PASSWORD=
 Depois rode as migrations:
 
 ```bash
-php artisan migrate
+php artisan migrate --seed
 ```
 
 ## 📂 Storage (Upload de arquivos)
@@ -202,6 +204,11 @@ rm -rf .git
 git init
 git add .
 git commit -m "Initial commit"
+
+git remote add origin https://github.com/SEU-USUARIO/NOVO-REPOSITORIO.git 
+
+git branch -M main 
+git push -u origin main
 ```
 
 ## 📌 Tecnologias usadas
@@ -209,8 +216,25 @@ git commit -m "Initial commit"
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white)
 ![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-F8D146?style=for-the-badge&logo=alpine.js&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ## 📄 Licença
 
 Este projeto é livre para uso como base em projetos pessoais e profissionais.
+
+## 👨‍💻 Desenvolvido por
+
+<table>
+    <tbody>
+        <tr>
+            <td align="center">
+                <a href="https://github.com/Kaique-GM">
+                    <img src="https://avatars.githubusercontent.com/u/163348525?v=4" width="100px;" alt="Kaique de Mattos" />
+                    <br />
+                    <sub><b>Kaique de Mattos</b></sub>
+                </a>
+            </td>
+        </tr>
+    </tbody>
+</table>
