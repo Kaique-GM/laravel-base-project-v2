@@ -71,16 +71,27 @@ export function initPrivacyModal() {
         localStorage.setItem('cookiePreferences', JSON.stringify(cookiePreferences));
     }
 
-    // Carregar scripts de Analytics
+    // Carregar scripts de Analytics (GA4)
     function loadAnalytics() {
         if (analyticsLoaded) return;
 
         analyticsLoaded = true;
 
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            window.dataLayer.push(arguments);
+        }
+
+        window.gtag = gtag;
+
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXxx');
+
         const script = document.createElement('script');
 
         script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; //Substituir pelo correto
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXxx';
 
         document.head.appendChild(script);
     }
