@@ -1,0 +1,156 @@
+/* Animations */
+
+/* Animate upDown */
+.animate-upDown {
+    animation: slideUpDown 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes slideUpDown {
+    0% {
+        transform: translateY(-50px);
+    }
+
+    100% {
+        transform: translateY(50px);
+    }
+}
+
+/* Animate upDown reverse */
+.animate-upDown-reverse {
+    animation: slideUpDownReverse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes slideUpDownReverse {
+    0% {
+        transform: translateY(50px);
+    }
+
+    100% {
+        transform: translateY(-50px);
+    }
+}
+
+/* Animate bounceRight */
+.animate-bounceRight {
+    animation: bounceRight 1.5s ease-in-out infinite alternate;
+
+@keyframes bounceRight {
+    0% {
+        transform: translateX(0px);
+    }
+
+    100% {
+        transform: translateX(50px);
+    }
+}}
+
+
+/* Reveal grow */
+.reveal-grow {
+    opacity: 0;
+    transform: scale(0.6);
+}
+
+.animate-grow {
+    animation: grow 0.8s ease-out forwards;
+}
+
+@keyframes grow {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Reveal right */
+.reveal-right {
+    opacity: 0;
+    transform: translateX(100px);
+    will-change: transform, opacity;
+}
+
+.animate-right {
+    animation: slideInRight 1s ease-out forwards;
+}
+
+
+@keyframes slideInRight {
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Reveal left */
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    will-change: transform, opacity;
+}
+
+.animate-left {
+    animation: slideInLeft 1s ease-out forwards;
+}
+
+@keyframes slideInLeft {
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Reveal diagonal left*/
+.reveal-leftDiagonal {
+    opacity: 0;
+    transform: translate(-100px, -100px) rotate(-12deg);
+    transform-origin: top left;
+    will-change: transform, opacity;
+}
+
+.animate-leftDiagonal {
+    animation: slideInleftDiagonal 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideInleftDiagonal {
+    to {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+
+/* Reveal diagonal right */
+.reveal-rightDiagonal {
+    opacity: 0;
+    transform: translate(100px, -100px) rotate(12deg);
+    transform-origin: top right;
+    will-change: transform, opacity;
+}
+
+.animate-rightDiagonal {
+    animation: slideInRightDiagonal 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideInRightDiagonal {
+    to {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+
+/* Loop */
+
+.marquee-track {
+    width: max-content;
+    animation: marquee 35s linear infinite;
+}
+
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
