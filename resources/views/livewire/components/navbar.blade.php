@@ -1,10 +1,11 @@
 <nav class="w-full">
-    <div class="max-w-screen-2xl mx-auto px-2 lg:px-16 py-5 flex flex-col justify-center items-center border-b border-zinc-800 bg-zinc-950">
-        <div
-            class="w-full px-6 py-2 flex flex-col md:flex-row items-center justify-between">
+    <div
+        class="max-w-screen-2xl mx-auto px-2 lg:px-16 py-5 flex flex-col justify-center items-center border-b border-zinc-800 bg-zinc-950">
+        <div class="w-full px-6 py-2 flex flex-col md:flex-row items-center justify-between">
             <div class="flex justify-between items-center gap-3 mt-2 md:mt-0">
                 <a href="/" class="flex text-white font-bold justify-center items-center gap-5 text-xl">
-                    <img src="{{ asset('images/pixel.gif') }}" alt="GIF Kaique-Gm" draggable="false" class="max-h-16">
+                    <img src="{{ asset('images/pixel.gif') }}" alt="GIF Kaique-Gm" draggable="false" loading="eager"
+                        fetchpriority="high" class="max-h-16">
 
                     <p>Projeto Base</p>
                 </a>
